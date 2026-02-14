@@ -54,10 +54,8 @@
     <hr>
 
     <div class="profil">
-        <img src="![1000289032](https://github.com/user-attachments/assets/bda7d6ef-0bec-49f3-ba73-6d406bc826dd)
-">
-
-        <div>
+        <img src="Lala.jpg.">
+<div>
             <p><strong>⋆.𐙚𝓝𝓪𝓶𝓪:</strong>Laura Jalianti Van Hayer</p>
             <p><strong>⋆.𐙚𝓚𝓮𝓵𝓪𝓼:</strong>XI-4</p>
             <p><strong>⋆.𐙚𝓢𝓮𝓴𝓸𝓵𝓪𝓱:</strong>SMAN 5 Cimahi</p>
