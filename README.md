@@ -54,7 +54,7 @@
     <hr>
 
     <div class="profil">
-        <img src="![1000289032](https://github.com/user-attachments/assets/fdaa33a7-8778-450c-a233-582f21b38bb8)
+        <img src="![1000291259](https://github.com/user-attachments/assets/f73e9aa2-bf21-426b-a005-859ee2027a46)
 ">
 <div>
             <p><strong>⋆.𐙚𝓝𝓪𝓶𝓪:</strong>Laura Jalianti Van Hayer</p>
@@ -77,7 +77,7 @@
     <h2>⋆.𐙚 ̊𝓡𝓲𝔀𝓪𝔂𝓪𝓽 𝓟𝓮𝓷𝓭𝓲𝓭𝓲𝓴𝓪𝓷𖹭.ᐟ</h2>
     <table>
         <tr>
-            <th>No</th>
+            <th>No.</th>
             <th>Sekolah</th>
             <th>Tahun</th>
         </tr>
