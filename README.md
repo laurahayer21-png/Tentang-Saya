@@ -54,7 +54,8 @@
     <hr>
 
     <div class="profil">
-        <img src="Lala.jpg.">
+        <img src="![1000289032](https://github.com/user-attachments/assets/fdaa33a7-8778-450c-a233-582f21b38bb8)
+">
 <div>
             <p><strong>⋆.𐙚𝓝𝓪𝓶𝓪:</strong>Laura Jalianti Van Hayer</p>
             <p><strong>⋆.𐙚𝓚𝓮𝓵𝓪𝓼:</strong>XI-4</p>
